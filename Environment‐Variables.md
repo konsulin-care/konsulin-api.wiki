@@ -17,6 +17,7 @@ These variables **must** be set in your `.env` file. The application will fail t
 | `MINIO_PASSWORD` | MinIO Secret Key / Password. | `QqSZEmT9...` |
 | `RABBITMQ_USERNAME` | RabbitMQ Username. | `guest` |
 | `RABBITMQ_PASSWORD` | RabbitMQ Password. | `password` |
+| `REDIS_PASSWORD` | Redis Authentication Password. | `password` |
 
 ## Optional Variables (Defaults Provided)
 These variables have hardcoded defaults in `config.go`. You can override them in `.env` if you need to change ports, limits, or pricing.
