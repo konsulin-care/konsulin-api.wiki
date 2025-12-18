@@ -34,7 +34,6 @@ These variables have hardcoded defaults in `config.go`. You can override them in
 | Variable | Default | Description |
 | :--- | :--- | :--- |
 | `REDIS_HOST` | `localhost` | Redis server hostname. |
-| `REDIS_PASSWORD` | `redispass` | Redis auth password. |
 | `RABBITMQ_HOST` | `localhost` | RabbitMQ server hostname. |
 | `RABBITMQ_PORT` | `5672` | RabbitMQ AMQP port. |
 | `MINIO_HOST` | `localhost` | Minio Object Storage hostname. |
