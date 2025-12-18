@@ -1,6 +1,6 @@
 # Environment Variables
 
-This project uses a "Sensible Defaults" approach. You only need to configure sensitive variables or those specific to your environment.
+This project uses a "Sensible Defaults" approach. You'll only need to configure sensitive variables or those specific to your environment.
 
 ## Required Variables (Sensitive)
 These variables **must** be set in your `.env` file.
