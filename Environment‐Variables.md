@@ -13,8 +13,6 @@ These variables **must** be set in your `.env` file. The application will fail t
 | `APP_PAYMENT_GATEWAY_USERNAME` | OY! Indonesia Username. | `harman` |
 | `APP_PAYMENT_GATEWAY_API_KEY` | OY! Indonesia API Key. | `777672e2-...` |
 | `APP_XENDIT_API_KEY` | Xendit API Key. | `xnd_...` |
-| `MINIO_USERNAME` | MinIO Access Key / Username. | `minioUserHarman` |
-| `MINIO_PASSWORD` | MinIO Secret Key / Password. | `QqSZEmT9...` |
 | `RABBITMQ_USERNAME` | RabbitMQ Username. | `guest` |
 | `RABBITMQ_PASSWORD` | RabbitMQ Password. | `password` |
 | `REDIS_PASSWORD` | Redis Authentication Password. | `password` |
@@ -36,8 +34,6 @@ These variables have hardcoded defaults in `config.go`. You can override them in
 | `REDIS_HOST` | `localhost` | Redis server hostname. |
 | `RABBITMQ_HOST` | `localhost` | RabbitMQ server hostname. |
 | `RABBITMQ_PORT` | `5672` | RabbitMQ AMQP port. |
-| `MINIO_HOST` | `localhost` | Minio Object Storage hostname. |
-| `MINIO_PORT` | `9000` | Minio API port. |
 | `APP_FHIR_BASE_URL` | `http://localhost:8080/fhir/` | URL for the Blaze FHIR server. |
 
 ### Webhooks
