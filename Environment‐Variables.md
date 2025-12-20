@@ -10,12 +10,16 @@ These variables **must** be set in your `.env` file. The application will fail t
 | `APP_JWT_SECRET` | Secret key for signing JWT tokens. | `6r7OLzkYTaRzgP@...` |
 | `JWT_HOOK_KEY` | Private EC key for signing outgoing webhooks. | `-----BEGIN EC PRIVATE KEY...` |
 | `SUPERADMIN_API_KEY` | Static key for bypassing RBAC (System Admin). | `some-secure-password` |
-| `APP_PAYMENT_GATEWAY_USERNAME` | OY! Indonesia Username. | `harman` |
-| `APP_PAYMENT_GATEWAY_API_KEY` | OY! Indonesia API Key. | `777672e2-...` |
-| `APP_XENDIT_API_KEY` | Xendit API Key. | `xnd_...` |
+| `REDIS_PASSWORD` | Redis Authentication Password. | `password` |
 | `RABBITMQ_USERNAME` | RabbitMQ Username. | `guest` |
 | `RABBITMQ_PASSWORD` | RabbitMQ Password. | `password` |
-| `REDIS_PASSWORD` | Redis Authentication Password. | `password` |
+| `APP_PAYMENT_GATEWAY_USERNAME` | OY! Indonesia Username. | `harman` |
+| `APP_PAYMENT_GATEWAY_API_KEY` | OY! Indonesia API Key. | `777672e2-...` |
+| `APP_PAYMENT_GATEWAY_BASE_URL` | OY! API URL (Staging vs Prod). | `https://URL HERE/api/..` |
+| `APP_XENDIT_API_KEY` | Xendit API Key. | `xnd_...` |
+| `APP_KONSULIN_BANK_ACCOUNT_NUMBER`| Corporate bank account for manual transfers. | `1234567890` |
+| `APP_KONSULIN_FINANCE_EMAIL` | Email address for finance notifications. | `finance@somewhere.com` |
+| `APP_SUPERTOKEN_KONSULIN_DASHBOARD_ADMIN_EMAIL` | Admin email for the SuperTokens dashboard. | `admin@somewhere.com` |
 
 ## Optional Variables (Defaults Provided)
 These variables have hardcoded defaults in `config.go`. You can override them in `.env` if you need to change ports, limits, or pricing.
@@ -32,9 +36,11 @@ These variables have hardcoded defaults in `config.go`. You can override them in
 | Variable | Default | Description |
 | :--- | :--- | :--- |
 | `REDIS_HOST` | `localhost` | Redis server hostname. |
+| `REDIS_PORT` | `6379` | Redis server port. |
 | `RABBITMQ_HOST` | `localhost` | RabbitMQ server hostname. |
 | `RABBITMQ_PORT` | `5672` | RabbitMQ AMQP port. |
 | `APP_FHIR_BASE_URL` | `http://localhost:8080/fhir/` | URL for the Blaze FHIR server. |
+| `SUPERTOKEN_CONNECTION_URI` | `http://localhost:3567` | URL for the SuperTokens Core service. |
 
 ### Webhooks
 | Variable | Default | Purpose |
