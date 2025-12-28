@@ -20,6 +20,7 @@ These variables **must** be set in your `.env` file. The application will fail t
 | `APP_KONSULIN_BANK_ACCOUNT_NUMBER`| Corporate bank account for manual transfers. | `1234567890` |
 | `APP_KONSULIN_FINANCE_EMAIL` | Email address for finance notifications. | `finance@somewhere.com` |
 | `APP_SUPERTOKEN_KONSULIN_DASHBOARD_ADMIN_EMAIL` | Admin email for the SuperTokens dashboard. | `admin@somewhere.com` |
+| `SUPERTOKEN_API_KEY` | SuperTokens API Key. | `prigo` |
 
 ## Optional Variables (Defaults Provided)
 These variables have hardcoded defaults in `config.go`. You can override them in `.env` if you need to change ports, limits, or pricing.
