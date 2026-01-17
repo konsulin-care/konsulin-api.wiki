@@ -7,19 +7,19 @@ These variables **must** be set in your `.env` file. The application will fail t
 
 | Variable | Description | Example |
 | :--- | :--- | :--- |
-| `APP_JWT_SECRET` | Secret key for signing JWT tokens. | `6r7OLzkYTaRzgP@...` |
-| `JWT_HOOK_KEY` | Private EC key for signing outgoing webhooks. | `-----BEGIN EC PRIVATE KEY...` |
-| `SUPERADMIN_API_KEY` | Static key for bypassing RBAC (System Admin). | `some-secure-password` |
-| `REDIS_PASSWORD` | Redis Authentication Password. | `password` |
-| `RABBITMQ_USERNAME` | RabbitMQ Username. | `guest` |
-| `RABBITMQ_PASSWORD` | RabbitMQ Password. | `password` |
+| `APP_JWT_SECRET` | Secret key for signing JWT tokens, which is set to be at least 32-character long. This can be omitted for local development purpose. | `6r7OLzkYTaRzgP@...` |
+| `JWT_HOOK_KEY` | Private EC key for signing outgoing webhooks. This key authenticates requests sent to Konsulin's webhook service. You may request the key to access Konsulin's staging webhook service *only if* such service is required to test the feature you're implementing locally. | `-----BEGIN EC PRIVATE KEY...` |
+| `SUPERADMIN_API_KEY` | Static key for partially bypassing RBAC (System Admin). This key only allows access for specific FHIR resources only. | `some-secure-password` |
+| `REDIS_PASSWORD` | Redis Authentication Password, as configured in the `docker-compose.yml`. | `password` |
+| `RABBITMQ_USERNAME` | RabbitMQ Username, as configured in the `docker-compose.yml`. | `guest` |
+| `RABBITMQ_PASSWORD` | RabbitMQ Password, as configured in the `docker-compose.yml`. | `password` |
 | `APP_PAYMENT_GATEWAY_USERNAME` | OY! Indonesia Username. | `harman` |
 | `APP_PAYMENT_GATEWAY_API_KEY` | OY! Indonesia API Key. | `777672e2-...` |
 | `APP_PAYMENT_GATEWAY_BASE_URL` | OY! API URL (Staging vs Prod). | `https://URL HERE/api/..` |
-| `APP_XENDIT_API_KEY` | Xendit API Key. | `xnd_...` |
-| `APP_KONSULIN_BANK_ACCOUNT_NUMBER`| Corporate bank account for manual transfers. | `1234567890` |
-| `APP_KONSULIN_FINANCE_EMAIL` | Email address for finance notifications. | `finance@somewhere.com` |
-| `APP_SUPERTOKEN_KONSULIN_DASHBOARD_ADMIN_EMAIL` | Admin email for the SuperTokens dashboard. | `admin@somewhere.com` |
+| `APP_XENDIT_API_KEY` | Xendit API Key. Kindly register to Xendit to acquire this key. | `xnd_...` |
+| `APP_KONSULIN_BANK_ACCOUNT_NUMBER`| Corporate bank account for manual transfers. This is only required for production; you may put any digits as a placeholder. | `1234567890` |
+| `APP_KONSULIN_FINANCE_EMAIL` | Email address for finance notifications. This is only required for production; you may put any email address as a placeholder. | `finance@somewhere.com` |
+| `APP_SUPERTOKEN_KONSULIN_DASHBOARD_ADMIN_EMAIL` | Admin email for the SuperTokens dashboard. This is only required for production; you may put any email address as a placeholder. | `admin@somewhere.com` |
 | `SUPERTOKEN_API_KEY` | SuperTokens Core API Key (Min 20 chars; alphanumeric, -, =). | `p1r2i3g4-o5r6-i7a8-n9n0` |
 
 ## Optional Variables (Defaults Provided)
